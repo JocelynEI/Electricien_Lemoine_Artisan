@@ -1,0 +1,1178 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <title>Electricien Lemoine - Électricien à Lyon | Dépannage et installations</title>
+  <meta name="description" content="Electricien Lemoine, artisan électricien à Lyon : dépannage électrique urgent 7j/7, installations, rénovation et mise aux normes NF C 15-100. Devis gratuit.">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <style>
+    :root {
+      --primary: #0b1f3b;   /* bleu foncé */
+      --secondary: #ffb400; /* jaune */
+      --light: #f5f7fb;
+      --text: #222;
+      --muted: #666;
+      --max-width: 1100px;
+      --radius: 10px;
+      --shadow-soft: 0 10px 30px rgba(0,0,0,0.08);
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      color: var(--text);
+      background: #ffffff;
+      line-height: 1.6;
+    }
+
+    a {
+      text-decoration: none;
+      color: inherit;
+    }
+
+    img {
+      max-width: 100%;
+      display: block;
+    }
+
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 50;
+      background: rgba(11,31,59,0.97);
+      backdrop-filter: blur(8px);
+      color: #fff;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+    }
+
+    .nav {
+      max-width: var(--max-width);
+      margin: 0 auto;
+      padding: 0.7rem 1.5rem;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1.5rem;
+    }
+
+    .logo {
+      display: flex;
+      align-items: center;
+      gap: 0.6rem;
+      font-weight: 700;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+      font-size: 0.95rem;
+    }
+
+    .logo-icon {
+      width: 32px;
+      height: 32px;
+      border-radius: 50%;
+      border: 2px solid var(--secondary);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1.1rem;
+    }
+
+    nav ul {
+      list-style: none;
+      display: flex;
+      gap: 1rem;
+      font-size: 0.95rem;
+    }
+
+    nav a {
+      padding: 0.35rem 0.7rem;
+      border-radius: 999px;
+      transition: background 0.2s, color 0.2s;
+      color: rgba(255,255,255,0.85);
+    }
+
+    nav a:hover {
+      background: rgba(255,255,255,0.1);
+      color: #fff;
+    }
+
+    .nav-cta a {
+      background: var(--secondary);
+      color: #000;
+      font-weight: 600;
+      padding: 0.4rem 0.9rem;
+    }
+
+    main {
+      scroll-behavior: smooth;
+    }
+
+    section {
+      padding: 4rem 1.5rem;
+    }
+
+    .container {
+      max-width: var(--max-width);
+      margin: 0 auto;
+    }
+
+    h1, h2, h3 {
+      font-weight: 700;
+      color: var(--primary);
+    }
+
+    h2 {
+      font-size: 1.9rem;
+      margin-bottom: 0.5rem;
+    }
+
+    .section-intro {
+      max-width: 650px;
+      margin-bottom: 2rem;
+      color: var(--muted);
+      font-size: 0.98rem;
+    }
+
+    /* HERO */
+    .hero {
+      background: radial-gradient(circle at top left, #26406e 0, #0b1f3b 50%, #050814 100%);
+      color: #fff;
+      padding-top: 5rem;
+      padding-bottom: 4rem;
+    }
+
+    .hero-grid {
+      display: grid;
+      grid-template-columns: minmax(0,2fr) minmax(0,1.7fr);
+      gap: 3rem;
+      align-items: center;
+    }
+
+    .badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      background: rgba(0,0,0,0.25);
+      border: 1px solid rgba(255,255,255,0.25);
+      padding: 0.35rem 0.9rem;
+      border-radius: 999px;
+      font-size: 0.8rem;
+      margin-bottom: 1rem;
+    }
+
+    .badge span {
+      background: rgba(255,255,255,0.1);
+      padding: 0.15rem 0.5rem;
+      border-radius: 999px;
+      font-size: 0.7rem;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+    }
+
+    .hero h1 {
+      font-size: clamp(2.2rem, 4vw, 2.8rem);
+      line-height: 1.15;
+      margin-bottom: 0.8rem;
+      color: #fff;
+    }
+
+    .hero h1 span {
+      color: var(--secondary);
+    }
+
+    .hero-subtitle {
+      font-size: 1.02rem;
+      margin-bottom: 1.2rem;
+      color: rgba(255,255,255,0.85);
+    }
+
+    .hero-list {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.8rem;
+      margin-bottom: 1.8rem;
+      font-size: 0.9rem;
+    }
+
+    .hero-list li {
+      list-style: none;
+      padding: 0.35rem 0.75rem;
+      border-radius: 999px;
+      background: rgba(0,0,0,0.3);
+      border: 1px solid rgba(255,255,255,0.18);
+      display: flex;
+      align-items: center;
+      gap: 0.4rem;
+    }
+
+    .hero-list li::before {
+      content: "✔";
+      font-size: 0.8rem;
+      color: var(--secondary);
+    }
+
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.8rem;
+      align-items: center;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0.4rem;
+      padding: 0.7rem 1.3rem;
+      border-radius: 999px;
+      border: none;
+      cursor: pointer;
+      font-weight: 600;
+      font-size: 0.95rem;
+      transition: transform 0.12s ease, box-shadow 0.12s ease, background 0.2s;
+      box-shadow: 0 8px 18px rgba(0,0,0,0.3);
+    }
+
+    .btn-primary {
+      background: var(--secondary);
+      color: #000;
+    }
+
+    .btn-primary:hover {
+      transform: translateY(-1px);
+      box-shadow: 0 12px 24px rgba(0,0,0,0.4);
+    }
+
+    .btn-outline {
+      background: transparent;
+      color: #fff;
+      border: 1px solid rgba(255,255,255,0.5);
+      box-shadow: none;
+    }
+
+    .btn-outline:hover {
+      background: rgba(255,255,255,0.08);
+    }
+
+    .hero-phone {
+      font-size: 0.95rem;
+      opacity: 0.9;
+    }
+
+    .hero-phone strong {
+      font-size: 1.05rem;
+    }
+
+    .hero-visual {
+      background: radial-gradient(circle at top left, rgba(255,255,255,0.1), transparent 55%);
+      padding: 1.2rem;
+      border-radius: 24px;
+      border: 1px solid rgba(255,255,255,0.12);
+      box-shadow: 0 18px 35px rgba(0,0,0,0.35);
+    }
+
+    .hero-visual-inner {
+      background: rgba(3,5,15,0.9);
+      border-radius: 18px;
+      padding: 1rem;
+      display: grid;
+      gap: 0.8rem;
+    }
+
+    .hero-stats {
+      display: flex;
+      justify-content: space-between;
+      gap: 0.8rem;
+      font-size: 0.85rem;
+      color: rgba(255,255,255,0.75);
+    }
+
+    .hero-stat strong {
+      display: block;
+      font-size: 1.3rem;
+      color: var(--secondary);
+    }
+
+    .hero-photo-placeholder {
+      border-radius: 14px;
+      border: 1px dashed rgba(255,255,255,0.25);
+      padding: 1rem;
+      font-size: 0.85rem;
+      color: rgba(255,255,255,0.75);
+    }
+
+    .hero-photo-placeholder span {
+      display: block;
+      margin-top: 0.4rem;
+      font-size: 0.8rem;
+      opacity: 0.8;
+    }
+
+    /* SERVICES */
+    .services {
+      background: var(--light);
+    }
+
+    .services-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+      gap: 1.5rem;
+    }
+
+    .card {
+      background: #fff;
+      border-radius: var(--radius);
+      padding: 1.5rem;
+      box-shadow: var(--shadow-soft);
+      border: 1px solid rgba(15,23,42,0.04);
+    }
+
+    .card h3 {
+      font-size: 1.1rem;
+      margin-bottom: 0.4rem;
+    }
+
+    .card p {
+      font-size: 0.93rem;
+      color: var(--muted);
+      margin-bottom: 0.6rem;
+    }
+
+    .card-tag {
+      display: inline-block;
+      font-size: 0.75rem;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      padding: 0.15rem 0.5rem;
+      border-radius: 999px;
+      background: rgba(255,180,0,0.12);
+      color: #8a5b00;
+      margin-bottom: 0.5rem;
+    }
+
+    /* POURQUOI NOUS CHOISIR */
+    .why-grid {
+      display: grid;
+      grid-template-columns: minmax(0,1.7fr) minmax(0,1.3fr);
+      gap: 2.5rem;
+      align-items: flex-start;
+    }
+
+    .list-check {
+      list-style: none;
+      display: grid;
+      gap: 0.6rem;
+      font-size: 0.95rem;
+      color: var(--muted);
+    }
+
+    .list-check li {
+      position: relative;
+      padding-left: 1.6rem;
+    }
+
+    .list-check li::before {
+      content: "✔";
+      position: absolute;
+      left: 0;
+      top: 0.1rem;
+      font-size: 0.8rem;
+      color: var(--secondary);
+    }
+
+    .highlight-box {
+      background: var(--primary);
+      color: #fff;
+      border-radius: var(--radius);
+      padding: 1.3rem 1.5rem;
+      box-shadow: var(--shadow-soft);
+    }
+
+    .highlight-box p {
+      font-size: 0.92rem;
+      color: rgba(255,255,255,0.85);
+    }
+
+    /* À PROPOS */
+    .about {
+      background: #fff;
+    }
+
+    .about-grid {
+      display: grid;
+      grid-template-columns: minmax(0,1.5fr) minmax(0,1.5fr);
+      gap: 2rem;
+      align-items: start;
+    }
+
+    .about-badge {
+      font-size: 0.8rem;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--secondary);
+      margin-bottom: 0.6rem;
+      font-weight: 600;
+    }
+
+    .about p {
+      font-size: 0.95rem;
+      color: var(--muted);
+      margin-bottom: 0.9rem;
+    }
+
+    .about-list {
+      list-style: none;
+      display: grid;
+      gap: 0.3rem;
+      font-size: 0.9rem;
+      color: var(--muted);
+    }
+
+    .about-list li::before {
+      content: "• ";
+      color: var(--secondary);
+    }
+
+    /* ZONE */
+    .zone {
+      background: var(--light);
+    }
+
+    .zone-grid {
+      display: grid;
+      grid-template-columns: minmax(0,1.5fr) minmax(0,1.5fr);
+      gap: 2rem;
+    }
+
+    .pill-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.5rem;
+      margin-top: 0.7rem;
+    }
+
+    .pill {
+      font-size: 0.85rem;
+      padding: 0.3rem 0.8rem;
+      border-radius: 999px;
+      border: 1px solid rgba(0,0,0,0.08);
+      background: #fff;
+      color: var(--muted);
+    }
+
+    /* AVIS */
+    .testimonials-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px,1fr));
+      gap: 1.5rem;
+    }
+
+    .testimonial {
+      background: #fff;
+      border-radius: var(--radius);
+      padding: 1.4rem;
+      box-shadow: var(--shadow-soft);
+      border-left: 4px solid var(--secondary);
+      font-size: 0.95rem;
+    }
+
+    .testimonial-footer {
+      margin-top: 0.7rem;
+      font-size: 0.85rem;
+      color: var(--muted);
+    }
+
+    .stars {
+      color: #ffbe3d;
+      font-size: 0.9rem;
+      margin-bottom: 0.3rem;
+    }
+
+    /* FAQ */
+    .faq-grid {
+      display: grid;
+      grid-template-columns: minmax(0,1.5fr) minmax(0,1.5fr);
+      gap: 2rem;
+      align-items: flex-start;
+    }
+
+    .faq-item {
+      margin-bottom: 1.2rem;
+    }
+
+    .faq-item h3 {
+      font-size: 1rem;
+      margin-bottom: 0.25rem;
+    }
+
+    .faq-item p {
+      font-size: 0.92rem;
+      color: var(--muted);
+    }
+
+    /* CONTACT */
+    .contact {
+      background: #050814;
+      color: #fff;
+    }
+
+    .contact-grid {
+      display: grid;
+      grid-template-columns: minmax(0,1.2fr) minmax(0,1.8fr);
+      gap: 2.5rem;
+      align-items: flex-start;
+    }
+
+    .contact h2 {
+      color: #fff;
+    }
+
+    .contact p,
+    .contact li,
+    .contact label {
+      color: rgba(255,255,255,0.88);
+    }
+
+    .contact-list {
+      list-style: none;
+      font-size: 0.95rem;
+      display: grid;
+      gap: 0.5rem;
+      margin: 1rem 0;
+    }
+
+    .contact-list strong {
+      color: #fff;
+    }
+
+    .contact-tag {
+      display: inline-block;
+      margin-top: 0.4rem;
+      font-size: 0.8rem;
+      padding: 0.2rem 0.6rem;
+      border-radius: 999px;
+      background: rgba(255,255,255,0.08);
+      border: 1px solid rgba(255,255,255,0.15);
+    }
+
+    form {
+      background: rgba(5,8,20,0.9);
+      border-radius: var(--radius);
+      padding: 1.5rem;
+      box-shadow: 0 14px 35px rgba(0,0,0,0.6);
+      border: 1px solid rgba(255,255,255,0.08);
+    }
+
+    .form-row {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(150px,1fr));
+      gap: 1rem;
+      margin-bottom: 1rem;
+    }
+
+    label {
+      display: block;
+      font-size: 0.85rem;
+      margin-bottom: 0.25rem;
+    }
+
+    input, select, textarea {
+      width: 100%;
+      padding: 0.55rem 0.7rem;
+      border-radius: 6px;
+      border: 1px solid rgba(148,163,184,0.6);
+      background: rgba(15,23,42,0.85);
+      color: #fff;
+      font-size: 0.9rem;
+      font-family: inherit;
+    }
+
+    textarea {
+      min-height: 110px;
+      resize: vertical;
+    }
+
+    input:focus, select:focus, textarea:focus {
+      outline: none;
+      border-color: var(--secondary);
+      box-shadow: 0 0 0 1px rgba(255,180,0,0.4);
+    }
+
+    .form-footnote {
+      font-size: 0.78rem;
+      color: rgba(255,255,255,0.7);
+      margin-top: 0.7rem;
+    }
+
+    .btn-submit {
+      width: 100%;
+      margin-top: 0.5rem;
+      padding: 0.8rem 1.3rem;
+      background: var(--secondary);
+      color: #000;
+      font-weight: 600;
+      border-radius: 999px;
+      border: none;
+      cursor: pointer;
+      font-size: 0.95rem;
+      transition: transform 0.12s ease, box-shadow 0.12s ease, background 0.2s;
+      box-shadow: 0 10px 24px rgba(0,0,0,0.5);
+    }
+
+    .btn-submit:hover {
+      transform: translateY(-1px);
+      box-shadow: 0 14px 30px rgba(0,0,0,0.7);
+    }
+
+    .form-status {
+      margin-top: 0.8rem;
+      font-size: 0.85rem;
+    }
+    .form-status-success { color: #4ade80; }
+    .form-status-error   { color: #fca5a5; }
+
+    footer {
+      background: #020308;
+      color: rgba(255,255,255,0.7);
+      font-size: 0.78rem;
+      padding: 1rem 1.5rem 1.5rem;
+    }
+
+    .footer-inner {
+      max-width: var(--max-width);
+      margin: 0 auto;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.8rem;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .footer-inner a {
+      color: rgba(255,255,255,0.8);
+      text-decoration: underline;
+      text-decoration-thickness: 1px;
+      text-underline-offset: 3px;
+    }
+
+    @media (max-width: 900px) {
+      .hero-grid,
+      .why-grid,
+      .about-grid,
+      .zone-grid,
+      .faq-grid,
+      .contact-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .hero {
+        padding-top: 4.5rem;
+      }
+
+      nav ul {
+        display: none;
+      }
+    }
+
+    @media (max-width: 600px) {
+      section {
+        padding: 3rem 1.1rem;
+      }
+
+      .hero-actions {
+        flex-direction: column;
+        align-items: stretch;
+      }
+
+      .btn {
+        width: 100%;
+      }
+    }
+  </style>
+</head>
+<body>
+
+<!--
+  ⚠️ À PERSONNALISER AVANT MISE EN LIGNE :
+  - Téléphone : 04 78 12 34 56
+  - Email : contact@electricien-lemoine.fr
+  - Adresse : 23 Rue des Artisans, 69003 Lyon
+  - Endpoint Formspree : remplacez VOTRE_ENDPOINT_FORMSPREE
+-->
+
+<header>
+  <div class="nav">
+    <a href="#accueil" class="logo">
+      <div class="logo-icon">⚡</div>
+      <span>Electricien Lemoine</span>
+    </a>
+    <nav>
+      <ul>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#apropos">À propos</a></li>
+        <li><a href="#zone">Zone d'intervention</a></li>
+        <li><a href="#avis">Avis clients</a></li>
+        <li><a href="#faq">FAQ</a></li>
+        <li class="nav-cta"><a href="#contact">Devis gratuit</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main>
+
+  <!-- HERO -->
+  <section class="hero" id="accueil">
+    <div class="container hero-grid">
+      <div>
+        <div class="badge">
+          <span>Artisan électricien</span>
+          <div>Prestations à Lyon et métropole</div>
+        </div>
+        <h1>
+          <span>Électricien à Lyon</span> pour vos dépannages, installations
+          et rénovations électriques
+        </h1>
+        <p class="hero-subtitle">
+          Electricien Lemoine accompagne les particuliers et petites entreprises
+          lyonnaises pour tous leurs besoins en électricité : dépannages urgents,
+          rénovations complètes et mise aux normes de vos installations.
+        </p>
+        <ul class="hero-list">
+          <li>Dépannage électrique urgent 7j/7</li>
+          <li>Devis gratuit et détaillé</li>
+          <li>Interventions à Lyon et alentours</li>
+        </ul>
+        <div class="hero-actions">
+          <a href="tel:0478123456" class="btn btn-primary">
+            📞 Appeler maintenant
+          </a>
+          <a href="#contact" class="btn btn-outline">
+            ✉️ Demander un devis
+          </a>
+          <div class="hero-phone">
+            Urgence électricité Lyon : <br>
+            <strong>04 78 12 34 56</strong>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero-visual">
+        <div class="hero-visual-inner">
+          <div class="hero-stats">
+            <div class="hero-stat">
+              <strong>10+</strong>
+              <span>années d'expérience<br>en électricité générale</span>
+            </div>
+            <div class="hero-stat">
+              <strong>24h/24</strong>
+              <span>prise en charge<br>des urgences</span>
+            </div>
+          </div>
+          <div class="hero-photo-placeholder">
+            <strong>Emplacement photo</strong>
+            Artisan au travail sur un tableau électrique dans un intérieur lyonnais.
+            <span>(À remplacer par une photo réelle ou une image de banque d’images)</span>
+          </div>
+          <div class="hero-stats">
+            <div class="hero-stat">
+              <strong>4,9/5</strong>
+              <span>clients satisfaits<br>à Lyon et alentours</span>
+            </div>
+            <div class="hero-stat">
+              <strong>Accompagnement</strong>
+              <span>conseils personnalisés<br>avant chaque intervention</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- SERVICES -->
+  <section class="services" id="services">
+    <div class="container">
+      <h2>Nos services d'électricien à Lyon</h2>
+      <p class="section-intro">
+        Electricien Lemoine intervient à Lyon pour l’ensemble de vos besoins en
+        électricité : dépannage, recherche de panne, rénovation complète et mise
+        aux normes de vos installations, pour un confort et une sécurité durables.
+      </p>
+
+      <div class="services-grid">
+        <article class="card">
+          <div class="card-tag">Prioritaire</div>
+          <h3>Dépannage électrique urgent 7j/7</h3>
+          <p>
+            Coupure totale, disjoncteur qui saute, prises ou éclairages hors
+            service : nous intervenons rapidement à Lyon pour sécuriser votre
+            installation et rétablir votre alimentation électrique.
+          </p>
+        </article>
+
+        <article class="card">
+          <div class="card-tag">Diagnostic</div>
+          <h3>Recherche et réparation de pannes</h3>
+          <p>
+            Diagnostic précis des défauts (court-circuit, surcharge, matériel
+            défectueux, câbles endommagés) et solutions adaptées à votre
+            situation, expliquées de manière claire.
+          </p>
+        </article>
+
+        <article class="card">
+          <div class="card-tag">Rénovation</div>
+          <h3>Mise aux normes &amp; rénovation électrique</h3>
+          <p>
+            Mise en sécurité des installations anciennes, rénovation complète
+            d’appartements et de maisons, travaux réalisés dans le respect de la
+            norme NF C 15-100, avant vente, location ou travaux.
+          </p>
+        </article>
+
+        <article class="card">
+          <div class="card-tag">Tableaux</div>
+          <h3>Tableaux électriques &amp; protections</h3>
+          <p>
+            Remplacement de tableaux, ajout de protections différentielles,
+            réorganisation des circuits et adaptation de l’installation à vos
+            usages actuels et futurs.
+          </p>
+        </article>
+
+        <article class="card">
+          <div class="card-tag">Éclairage</div>
+          <h3>Éclairage intérieur &amp; extérieur</h3>
+          <p>
+            Étude et installation de solutions d’éclairage : spots, LED, éclairage
+            indirect, mise en valeur de façades, terrasses et jardins, avec des
+            solutions basse consommation.
+          </p>
+        </article>
+
+        <article class="card">
+          <div class="card-tag">Mobilité</div>
+          <h3>Bornes de recharge &amp; petits travaux</h3>
+          <p>
+            Pré-câblage et installation de bornes de recharge pour véhicules
+            électriques, ajout de prises, déplacements de points lumineux et
+            ajustements de votre installation.
+          </p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- POURQUOI -->
+  <section id="pourquoi">
+    <div class="container why-grid">
+      <div>
+        <h2>Pourquoi choisir Electricien Lemoine à Lyon&nbsp;?</h2>
+        <p class="section-intro">
+          Faire appel à un artisan local, c’est bénéficier d’un interlocuteur
+          unique, disponible et impliqué, qui connaît le terrain et traite chaque
+          intervention avec sérieux.
+        </p>
+        <ul class="list-check">
+          <li><strong>Artisan de proximité</strong> basé à Lyon, réactif et disponible.</li>
+          <li><strong>Transparence des tarifs</strong> : devis détaillés, pas de mauvaise surprise.</li>
+          <li><strong>Travaux conformes aux normes</strong> : respect strict de la norme NF C 15-100.</li>
+          <li><strong>Finitions soignées</strong> : chantier propre, intégration discrète des équipements.</li>
+          <li><strong>Conseils personnalisés</strong> pour optimiser votre installation et vos consommations.</li>
+        </ul>
+      </div>
+      <aside class="highlight-box">
+        <h3>Un interlocuteur unique pour votre électricité</h3>
+        <p>
+          Avec Electricien Lemoine, vous échangez directement avec l’artisan qui
+          intervient chez vous. Nous prenons le temps de comprendre vos besoins,
+          d’expliquer les enjeux de sécurité et de vous proposer des solutions
+          adaptées à votre logement, à vos équipements et à votre budget.
+        </p>
+      </aside>
+    </div>
+  </section>
+
+  <!-- À PROPOS -->
+  <section class="about" id="apropos">
+    <div class="container about-grid">
+      <div>
+        <div class="about-badge">À propos</div>
+        <h2>Electricien Lemoine, votre électricien de confiance à Lyon</h2>
+        <p>
+          Basé à Lyon, Electricien Lemoine accompagne les particuliers, les
+          petites entreprises et les syndics de copropriété pour tous leurs travaux
+          d’électricité : dépannage, rénovation, mise en sécurité, éclairage,
+          bornes de recharge…
+        </p>
+        <p>
+          Avec plus de 10 ans d’expérience, nous connaissons les spécificités du
+          parc immobilier lyonnais, des immeubles anciens aux résidences
+          récentes. Chaque intervention est pensée pour être durable, sûre et
+          respectueuse de votre intérieur.
+        </p>
+      </div>
+      <div>
+        <p><strong>En pratique, Electricien Lemoine, c’est :</strong></p>
+        <ul class="about-list">
+          <li>Un artisan expérimenté, basé à Lyon.</li>
+          <li>Des explications claires, sans jargon inutile.</li>
+          <li>Des rendez-vous respectés et des délais annoncés à l’avance.</li>
+          <li>Des matériaux de qualité, issus de marques reconnues.</li>
+          <li>Une assurance professionnelle couvrant les travaux réalisés.</li>
+        </ul>
+        <p>
+          Du petit dépannage à la rénovation complète, nous appliquons le même
+          niveau d’exigence et de sérieux sur chaque chantier.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ZONE -->
+  <section class="zone" id="zone">
+    <div class="container zone-grid">
+      <div>
+        <h2>Zone d’intervention : Lyon et métropole</h2>
+        <p class="section-intro">
+          Nous intervenons principalement à Lyon et dans les communes voisines
+          pour vos dépannages et travaux d’électricité. Chaque demande est étudiée
+          afin de garantir une intervention dans des délais cohérents.
+        </p>
+        <p>
+          <strong>Électricien à Lyon</strong> : nous couvrons l’ensemble des
+          arrondissements, du 1<sup>er</sup> au 9<sup>e</sup>, pour des
+          interventions ponctuelles ou des projets plus importants.
+        </p>
+      </div>
+      <div>
+        <p><strong>Principaux secteurs couverts :</strong></p>
+        <div class="pill-row">
+          <span class="pill">Lyon 1, 2, 3, 4</span>
+          <span class="pill">Lyon 5, 6, 7, 8, 9</span>
+          <span class="pill">Villeurbanne</span>
+          <span class="pill">Bron</span>
+          <span class="pill">Vénissieux</span>
+          <span class="pill">Caluire-et-Cuire</span>
+          <span class="pill">Oullins</span>
+          <span class="pill">Tassin-la-Demi-Lune</span>
+        </div>
+        <p style="margin-top:1rem;font-size:0.92rem;color:var(--muted);">
+          Pour une intervention hors de ces secteurs, n’hésitez pas à nous
+          contacter : nous étudierons votre demande et vous indiquerons les
+          possibilités.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- AVIS -->
+  <section id="avis">
+    <div class="container">
+      <h2>Avis de nos clients à Lyon</h2>
+      <p class="section-intro">
+        Nos clients sont les mieux placés pour parler de notre travail. Voici
+        quelques retours suite à des interventions réalisées à Lyon et dans la
+        métropole.
+      </p>
+      <div class="testimonials-grid">
+        <article class="testimonial">
+          <div class="stars">★★★★★</div>
+          <p>
+            “Panne totale en début de soirée, plus d’électricité dans l’appartement.
+            Intervention rapide, diagnostic clair et remise en service dans la
+            foulée. Très rassurant, professionnel et efficace.”
+          </p>
+          <div class="testimonial-footer">
+            — Claire, Lyon 3<sup>e</sup>
+          </div>
+        </article>
+        <article class="testimonial">
+          <div class="stars">★★★★★</div>
+          <p>
+            “Nous avons confié la rénovation de toute l’installation électrique
+            de notre appartement ancien. Travaux réalisés dans les délais, finitions
+            propres et très bons conseils sur l’éclairage. Je recommande vivement.”
+          </p>
+          <div class="testimonial-footer">
+            — Thomas &amp; Julie, Lyon 1<sup>er</sup>
+          </div>
+        </article>
+        <article class="testimonial">
+          <div class="stars">★★★★★</div>
+          <p>
+            “Installation d’une borne de recharge et modification du tableau
+            électrique. Travail sérieux, soigné, avec des explications pédagogiques
+            sur l’utilisation et la sécurité. Très satisfait de la prestation.”
+          </p>
+          <div class="testimonial-footer">
+            — Marc, Villeurbanne
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq">
+    <div class="container faq-grid">
+      <div>
+        <h2>Questions fréquentes</h2>
+        <p class="section-intro">
+          Vous avez des questions sur nos délais, nos tarifs ou le déroulement
+          d’une intervention ? Voici quelques réponses.
+        </p>
+      </div>
+      <div>
+        <div class="faq-item">
+          <h3>Quels sont vos délais pour un dépannage à Lyon&nbsp;?</h3>
+          <p>
+            Pour les urgences électriques (coupure totale, risque pour la
+            sécurité), nous faisons le maximum pour intervenir dans la journée.
+            Pour les interventions programmées, nous convenons avec vous d’un
+            créneau adapté à vos disponibilités.
+          </p>
+        </div>
+
+        <div class="faq-item">
+          <h3>Est-ce que vos devis sont gratuits&nbsp;?</h3>
+          <p>
+            Oui, nos devis sont gratuits et sans engagement. Ils sont détaillés
+            poste par poste pour que vous sachiez exactement ce qui est prévu et
+            à quel prix.
+          </p>
+        </div>
+
+        <div class="faq-item">
+          <h3>Travaillez-vous uniquement pour les particuliers&nbsp;?</h3>
+          <p>
+            Nous intervenons principalement pour les particuliers, mais également
+            pour les petits professionnels (bureaux, commerces) et les syndics de
+            copropriété.
+          </p>
+        </div>
+
+        <div class="faq-item">
+          <h3>Vos interventions respectent-elles la norme NF C 15-100&nbsp;?</h3>
+          <p>
+            Oui, nos travaux de rénovation et de création de circuits sont
+            réalisés dans le respect strict de la norme NF C 15-100 et des règles
+            de l’art.
+          </p>
+        </div>
+
+        <div class="faq-item">
+          <h3>Comment sont calculés vos tarifs&nbsp;?</h3>
+          <p>
+            Nos tarifs tiennent compte du temps passé, du niveau de technicité
+            requis et des fournitures utilisées. Le détail est indiqué dans le
+            devis et aucune prestation supplémentaire n’est réalisée sans votre
+            accord.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section class="contact" id="contact">
+    <div class="container contact-grid">
+      <div>
+        <h2>Contact &amp; demande de devis</h2>
+        <p>
+          Pour un dépannage, une rénovation ou un projet d’installation
+          électrique à Lyon, contactez-nous par téléphone ou via le formulaire
+          ci-contre. Nous vous répondrons dans les meilleurs délais.
+        </p>
+        <ul class="contact-list">
+          <li><strong>Téléphone :</strong> <a href="tel:0478123456">04 78 12 34 56</a></li>
+          <li><strong>Email :</strong> <a href="mailto:contact@electricien-lemoine.fr">contact@electricien-lemoine.fr</a></li>
+          <li><strong>Adresse :</strong> 23 Rue des Artisans, 69003 Lyon</li>
+        </ul>
+        <p>
+          <strong>Horaires d’ouverture :</strong><br>
+          Lundi au vendredi : 8h00 – 19h00<br>
+          Samedi : 9h00 – 13h00 (dépannage prioritaire)<br>
+          Dimanche et nuits : interventions possibles sur demande.
+        </p>
+        <span class="contact-tag">Électricien à Lyon et métropole</span>
+      </div>
+
+      <div>
+        <!-- Formulaire Formspree -->
+        <form action="https://formspree.io/f/VOTRE_ENDPOINT_FORMSPREE" method="POST">
+          <div class="form-row">
+            <div>
+              <label for="nom">Nom / Prénom *</label>
+              <input type="text" id="nom" name="nom" required>
+            </div>
+            <div>
+              <label for="telephone">Téléphone *</label>
+              <input type="tel" id="telephone" name="telephone" required>
+            </div>
+          </div>
+          <div class="form-row">
+            <div>
+              <label for="email">Email *</label>
+              <input type="email" id="email" name="email" required>
+            </div>
+            <div>
+              <label for="type">Type de demande *</label>
+              <select id="type" name="type" required>
+                <option value="">Choisissez une option</option>
+                <option value="depannage">Dépannage / panne</option>
+                <option value="renovation">Rénovation / mise aux normes</option>
+                <option value="eclairage">Éclairage</option>
+                <option value="borne">Borne de recharge</option>
+                <option value="autre">Autre demande</option>
+              </select>
+            </div>
+          </div>
+          <div>
+            <label for="message">Votre message *</label>
+            <textarea id="message" name="message" required
+              placeholder="Précisez le type de bien, la nature du problème ou du projet, et vos disponibilités."></textarea>
+          </div>
+
+          <!-- champs cachés utiles pour Formspree -->
+          <input type="hidden" name="_subject" value="Nouvelle demande de devis - Electricien Lemoine">
+          <input type="hidden" name="_language" value="fr">
+
+          <button type="submit" class="btn-submit">
+            Envoyer ma demande de devis
+          </button>
+          <p class="form-footnote">
+            * Champs obligatoires. Vos informations sont utilisées uniquement pour
+            répondre à votre demande et ne sont pas revendues à des tiers.
+          </p>
+        </form>
+
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="footer-inner">
+    <div>
+      © <span id="year"></span> Electricien Lemoine – Artisan électricien à Lyon. Tous droits réservés.
+    </div>
+    <div>
+      Site vitrine – Mentions légales et politique de confidentialité à compléter.
+    </div>
+  </div>
+</footer>
+
+<script>
+  document.getElementById('year').textContent = new Date().getFullYear();
+</script>
+
+</body>
+</html>
